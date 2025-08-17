@@ -1,0 +1,241 @@
+.projects-section {
+  padding: 4rem 2rem;
+  background-color: var(--secondary-blue);
+  color: var(--text-light);
+}
+
+.projects-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.projects-content h2 {
+  color: var(--neon-blue);
+  text-align: left;
+  margin-bottom: 3rem;
+  font-size: 2.5rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  background-color: var(--primary-dark-blue);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: var(--box-shadow);
+  transition: transform var(--transition-default), box-shadow var(--transition-default);
+  border: 1px solid rgba(100, 255, 218, 0.1);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--box-shadow-hover);
+  border: 1px solid var(--neon-blue);
+}
+
+.project-card h3 {
+  margin-top: 0;
+  color: var(--neon-green);
+  font-size: 1.5rem;
+}
+
+.project-card p {
+  color: var(--text-light-gray);
+  line-height: 1.6;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.project-details {
+  margin-top: 1rem;
+}
+
+.project-details li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+  color: var(--text-gray);
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.project-details li::before {
+  content: "▹";
+  color: var(--neon-purple);
+  position: absolute;
+  left: 0;
+}
+
+/* Remove bullet points and center links with project-link-button class */
+.project-details li:has(.project-link-button) {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.project-details li:has(.project-link-button)::before {
+  display: none;
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.project-links a {
+  color: var(--neon-blue);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color var(--transition-default);
+  font-size: 0.95rem;
+}
+
+.project-links a:hover {
+  color: var(--neon-purple);
+}
+
+.project-link-button {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--neon-blue);
+  border: 1px solid var(--neon-blue);
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all var(--transition-default);
+  margin-top: 0.5rem;
+}
+
+.project-link-button:hover {
+  background-color: var(--neon-blue);
+  color: var(--primary-dark-blue);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(100, 255, 218, 0.2);
+}
+
+@media (max-width: 1024px) {
+  .projects-section {
+    padding: 3rem 1.5rem;
+  }
+  
+  .projects-content h2 {
+    font-size: 2.2rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .projects-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .project-card {
+    padding: 1.5rem;
+  }
+  
+  .project-card h3 {
+    font-size: 1.4rem;
+  }
+  
+  .project-card p {
+    font-size: 0.95rem;
+  }
+  
+  .project-details li {
+    font-size: 0.9rem;
+  }
+  
+  .project-links a {
+    font-size: 0.9rem;
+  }
+  
+  .project-link-button {
+    font-size: 0.9rem;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .projects-content h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .project-card {
+    padding: 1.5rem;
+  }
+  
+  .project-card h3 {
+    font-size: 1.3rem;
+  }
+  
+  .project-links {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .project-links a {
+    font-size: 0.9rem;
+  }
+  
+  .project-link-button {
+    font-size: 0.9rem;
+  }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+  .projects-section {
+    padding: 2rem 1rem;
+  }
+  
+  .projects-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .project-card {
+    padding: 1rem;
+  }
+  
+  .project-card h3 {
+    font-size: 1.2rem;
+  }
+  
+  .project-card p {
+    font-size: 0.85rem;
+  }
+  
+  .project-details li {
+    font-size: 0.8rem;
+    padding-left: 1.25rem;
+  }
+  
+  .project-links a {
+    font-size: 0.85rem;
+  }
+  
+  .project-link-button {
+    font-size: 0.85rem;
+  }
+}

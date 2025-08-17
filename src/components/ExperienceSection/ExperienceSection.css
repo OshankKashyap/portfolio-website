@@ -1,0 +1,171 @@
+.experience-section {
+  padding: 4rem 2rem;
+  background-color: var(--primary-dark-blue);
+  color: var(--text-light);
+}
+
+.experience-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.experience-content h2 {
+  color: var(--neon-blue);
+  text-align: left;
+  margin-bottom: 3rem;
+  font-size: 2.5rem;
+}
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.experience-item {
+  background-color: var(--secondary-blue);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: var(--box-shadow);
+  transition: transform var(--transition-default), box-shadow var(--transition-default);
+}
+
+.experience-item:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--box-shadow-hover);
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(100, 255, 218, 0.2);
+  padding-bottom: 1rem;
+}
+
+.experience-header h3 {
+  margin: 0;
+  color: var(--neon-green);
+  font-size: 1.5rem;
+}
+
+.experience-position {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--neon-blue);
+}
+
+.experience-duration {
+  background-color: rgba(100, 255, 218, 0.1);
+  color: var(--neon-blue);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  border: 1px solid var(--neon-blue);
+}
+
+.experience-responsibilities {
+  margin: 0;
+  color: var(--text-light-gray);
+}
+
+.experience-responsibilities li {
+  margin-bottom: 0.5rem;
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.experience-responsibilities li::before {
+  content: "▹";
+  color: var(--neon-purple);
+  position: absolute;
+  left: 0;
+}
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+  .experience-section {
+    padding: 3rem 1.5rem;
+  }
+  
+  .experience-content h2 {
+    font-size: 2.2rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .experience-item {
+    padding: 1.5rem;
+  }
+  
+  .experience-header h3 {
+    font-size: 1.4rem;
+  }
+  
+  .experience-position {
+    font-size: 1.1rem;
+  }
+  
+  .experience-responsibilities li {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .experience-section {
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .experience-content h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .experience-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .experience-item {
+    padding: 1.5rem;
+  }
+  
+  .experience-header h3 {
+    font-size: 1.3rem;
+  }
+  
+  .experience-position {
+    font-size: 1rem;
+  }
+  
+  .experience-responsibilities li {
+    font-size: 0.9rem;
+    padding-left: 1.25rem;
+  }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+  .experience-section {
+    padding: 2rem 1rem;
+  }
+  
+  .experience-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .experience-item {
+    padding: 1rem;
+  }
+  
+  .experience-responsibilities li {
+    font-size: 0.85rem;
+    padding-left: 1rem;
+    margin-bottom: 0.4rem;
+  }
+}
